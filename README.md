@@ -57,9 +57,7 @@ O programa verifica:
 
 ## Autor
 
-## Autor
-
-Desenvolvido por **Lucas Henrique da Cruz Ferreir**. Este projeto faz parte do meu portfólio pessoal.
+Desenvolvido por **Lucas Henrique da Cruz Ferreira**. Este projeto faz parte do meu portfólio pessoal.
 
 <div align="center">
   <a href="https://github.com/lucas-hcf">
